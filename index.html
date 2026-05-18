@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MJ Real Estate — Demo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <img id="logo" src="images/logo.png" alt="MJ logo" />
+        <h1>Welcome to MJ Real Estate</h1>
+        <p class="sub">Demo prototype</p>
+      </header>
+
+      <section id="step-cities" class="step">
+        <h2>Select a city</h2>
+        <div class="buttons" id="cities">
+          <button class="btn city-btn">Mayorca</button>
+        </div>
+      </section>
+
+      <section id="step-type" class="step hidden">
+        <h2>Choose property type</h2>
+        <div class="buttons">
+          <button class="btn" data-type="house">House</button>
+          <button class="btn" data-type="apartment">Apartment</button>
+        </div>
+      </section>
+
+      <section id="step-apartments" class="step hidden">
+        <h2>Apartment Listings</h2>
+        <div class="grid" id="apartment-list">
+          <!-- Apartments inserted by script -->
+        </div>
+        <div class="actions">
+          <button id="restart" class="btn subtle">Start over</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>Demo for MJ company — show to owner</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
